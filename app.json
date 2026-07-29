@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "my-expo-app",
-    "slug": "my-expo-app",
+    "name": "autenticador",
+    "slug": "autenticador",
     "version": "1.0.0",
 
     "web": {
@@ -13,6 +13,12 @@
     },
 
     "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "La aplicación necesita acceso a la cámara para capturar el dataset de rostros."
+        }
+      ],
       [
         "expo-splash-screen",
         {
